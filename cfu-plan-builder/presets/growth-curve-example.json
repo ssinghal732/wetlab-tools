@@ -1,0 +1,79 @@
+{
+  "methods": {
+    "drip": {
+      "ul": 10,
+      "min": 3,
+      "max": 50,
+      "perPlate": null
+    }
+  },
+  "reps": {
+    "flask": {
+      "n": 3,
+      "from": "A",
+      "labels": null
+    }
+  },
+  "plan": [
+    {
+      "exp": "Growth",
+      "tp": 0,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B, Strain C",
+      "hi": 0,
+      "lo": -5,
+      "method": "drip",
+      "tech": 4,
+      "reps": "flask",
+      "note": "technical quadruplicate at time zero"
+    },
+    {
+      "exp": "Growth",
+      "tp": 3,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B, Strain C",
+      "hi": 0,
+      "lo": -5,
+      "method": "drip",
+      "tech": 2,
+      "reps": "flask",
+      "note": ""
+    },
+    {
+      "exp": "Growth",
+      "tp": 6,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B, Strain C",
+      "hi": -2,
+      "lo": -7,
+      "method": "drip",
+      "tech": 2,
+      "reps": "flask",
+      "note": ""
+    },
+    {
+      "exp": "Growth",
+      "tp": 12,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B, Strain C",
+      "hi": -3,
+      "lo": -8,
+      "method": "drip",
+      "tech": 2,
+      "reps": "flask",
+      "note": ""
+    },
+    {
+      "exp": "Growth",
+      "tp": 24,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B, Strain C",
+      "hi": -3,
+      "lo": -8,
+      "method": "drip",
+      "tech": 2,
+      "reps": "flask",
+      "note": ""
+    }
+  ]
+}

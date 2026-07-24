@@ -1,0 +1,101 @@
+{
+  "methods": {
+    "drip": {
+      "ul": 10,
+      "min": 3,
+      "max": 50,
+      "perPlate": null
+    },
+    "half_plate": {
+      "ul": 50,
+      "min": 15,
+      "max": 150,
+      "perPlate": 2
+    },
+    "whole_plate": {
+      "ul": 100,
+      "min": 30,
+      "max": 300,
+      "perPlate": 1
+    }
+  },
+  "reps": {
+    "standard": {
+      "n": 6,
+      "from": "A",
+      "labels": null
+    },
+    "subset": {
+      "n": 4,
+      "from": "A",
+      "labels": [
+        "A",
+        "B",
+        "D",
+        "F"
+      ]
+    }
+  },
+  "plan": [
+    {
+      "exp": "Competition",
+      "tp": 0,
+      "agar": "TSA",
+      "cond": "Strain A, Strain B",
+      "hi": 0,
+      "lo": 0,
+      "method": "whole_plate",
+      "tech": 1,
+      "reps": "standard",
+      "note": "inoculum check"
+    },
+    {
+      "exp": "Competition",
+      "tp": 0,
+      "agar": "TSA",
+      "cond": "Co-culture",
+      "hi": 0,
+      "lo": -5,
+      "method": "drip",
+      "tech": 2,
+      "reps": "standard",
+      "note": ""
+    },
+    {
+      "exp": "Competition",
+      "tp": 24,
+      "agar": "TSA",
+      "cond": "Strain A, Co-culture",
+      "hi": -2,
+      "lo": -7,
+      "method": "drip",
+      "tech": 2,
+      "reps": "standard",
+      "note": ""
+    },
+    {
+      "exp": "Competition",
+      "tp": 24,
+      "agar": "TSA+selective",
+      "cond": "Strain B, Control",
+      "hi": -1,
+      "lo": -6,
+      "method": "drip",
+      "tech": 2,
+      "reps": "standard",
+      "note": ""
+    },
+    {
+      "exp": "Competition",
+      "tp": 24,
+      "agar": "TSA",
+      "cond": "Supernatant",
+      "hi": 0,
+      "lo": -1,
+      "method": "half_plate",
+      "tech": 2,
+      "reps": "subset",
+      "note": "example of a reduced replicate set"
+    }
+  ]
+}

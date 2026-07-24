@@ -1,0 +1,19 @@
+# Generated output from the tools, not source
+*.xlsx
+*.xlsm
+*_plan.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node, if a tool ever needs a build step
+node_modules/
+npm-debug.log*
